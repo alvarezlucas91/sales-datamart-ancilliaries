@@ -1,0 +1,1 @@
+TRUNCATE ancillary_revenue.dim_feetype;

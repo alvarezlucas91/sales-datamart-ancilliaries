@@ -1,0 +1,3 @@
+elasticsearch==7.13.4
+fastparquet==2024.5.0
+Numpy==1.26.4

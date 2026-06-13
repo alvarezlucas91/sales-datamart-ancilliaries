@@ -1,0 +1,15 @@
+BEGIN
+TRANSACTION;
+
+DELETE
+FROM stg_treatment_input_parameter_pivot USING navitaire.treatment_input_parameter_pivot
+WHERE stg_treatment_input_parameter_pivot.treatmentid=navitaire.treatment_input_parameter_pivot.treatmentid;
+
+INSERT
+INTO navitaire.treatment_input_parameter_pivot
+SELECT *
+FROM stg_treatment_input_parameter_pivot stg;
+
+END
+TRANSACTION;
+
